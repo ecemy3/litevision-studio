@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python cache / virtualenv artifacts
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+model-export/.venv/
+model-export/.venv*/

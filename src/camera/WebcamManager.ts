@@ -9,8 +9,8 @@ export class WebcamManager {
   async initialize(): Promise<void> {
     this.stream = await navigator.mediaDevices.getUserMedia({
       video: {
-        width: 640,
-        height: 640,
+        width: { ideal: 1280 },
+        height: { ideal: 720 },
         facingMode: "user",
       },
       audio: false,
